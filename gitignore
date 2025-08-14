@@ -1,0 +1,37 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# OS/IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Data & outputs
+data/
+outputs/
+*.csv
+*.xlsx
+*.parquet
+*.log
+
+# Playwright
+playwright/.cache/
+*/playwright/.cache/
+
+# Misc
+.env
+*.bak
